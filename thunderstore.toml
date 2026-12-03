@@ -5,7 +5,7 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "JarlUlsfark"
 name = "ThomasTheTrain"
-versionNumber = "0.0.1"
+versionNumber = "1.0.0"
 description = "Turns Melinoe into Thomas the Tank Engine while running, and returns her to normal when she stops."
 websiteUrl = "https://github.com/Tal-lev/H2-ThomasTheTankEngine"
 containsNsfwContent = false
